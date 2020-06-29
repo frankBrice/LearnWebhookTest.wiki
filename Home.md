@@ -1,1 +1,1 @@
-Les webhooks offrent un mécanisme léger permettant à votre application d’être notifiée par un autre service lorsqu’un événement intéressant se produit. Dans ce module, vous allez voir comment déclencher une fonction Azure avec un webhook GitHub et comment analyser la charge utile en vue d’obtenir des insights.
+Testing Webhook
